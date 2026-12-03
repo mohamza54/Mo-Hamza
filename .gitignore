@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+jobspy/jobs.csv
+jobspy/jobs.jsonl
+jobspy/Mohamed_Hamza_CV_Malaysia_Product_Manager.docx
+jobspy/Mohamed_Hamza_CV_Malaysia_Product_Manager.pdf
